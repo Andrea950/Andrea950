@@ -2,7 +2,7 @@
 
 <img src="https://github.com/Andrea950.png" width="170" align="left" style="margin-right: 20px" />
 
-I'm a Management Engineering graduate from **Politecnico di Milano**, specialized in **Analytics for Business**. Along the way, I gained hands-on experience across marketing analytics and industrial production contexts, building statistical models to turn data into actionable insights for real business problems.
+I'm a Management Engineering graduate from **Politecnico di Milano**, specialized in **Analytics for Business**. Along the way, I gained hands-on experience across marketing analytics and industrial production contexts, building statistical models to turn data into actionable insights for real business problems. I am currently working in IT Consulting in Milan.
 
 That experience left me hooked on Data Analysis and Data Science — enough to want to build a career around it. This GitHub is my showcase for the projects I've found most exciting along the way.
 
