@@ -24,18 +24,6 @@ That experience left me hooked on Data Analysis and Data Science — enough to w
 ![Neural Networks](https://img.shields.io/badge/-Neural%20Networks-FF4088?style=flat-square)
 ![SPC](https://img.shields.io/badge/-SPC-EA4335?style=flat-square)
 
-<!--
-## Featured Projects
-
-<table>
-<tr>
-<td><a href="https://github.com/tuo-username/Netflix_sql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tuo-username&repo=Netflix_sql&theme=default" /></a></td>
-<td><a href="https://github.com/tuo-username/anomalies_detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tuo-username&repo=anomalies_detection&theme=default" /></a></td>
-<td><a href="https://github.com/tuo-username/churn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=tuo-username&repo=churn&theme=default" /></a></td>
-</tr>
-</table>
--->
-
 ## Curiosities about me
 
 Beyond work and my interest in data-related topics, I keep a few things going in my free time. I'm an outdoor sports enthusiast currently **training for a half marathon**, and a bit of a **classic film buff** — my phone has a running watch-list organized by decade. I'm also a **longtime Trading Card Game fan**, which has been a great way to rediscover the fun of healthy competition.
